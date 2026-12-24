@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>SYOS | Senior customer leadership for startups</title>
+<meta name="description" content="Your company needs you on every front. Not in every customer call. We bring the senior leadership your customer organization needs, one day a week.">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="SYOS">
+<meta property="og:title" content="SYOS | Senior customer leadership for startups">
+<meta property="og:description" content="Your company needs you on every front. Not in every customer call. We bring the senior leadership your customer organization needs, one day a week.">
+<meta name="twitter:card" content="summary">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#dff1f7,#06222e);--ink:light-dark(#06222e,#dff1f7);--card:light-dark(#fff,#0c3242);--mute:light-dark(#3b5a66,#9fc4d1);--line:light-dark(#06222e2b,#dff1f72b);--pink:#ff2e7e;--deep:#06222e;--ice:#dff1f7}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 Manrope,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3,p,ul,dl,dd{margin:0;padding:0}ul{list-style:none}
+h1,h2{font-weight:800;line-height:1.06;letter-spacing:-.02em;text-wrap:balance}
+h1{font-size:clamp(36px,5vw,58px)}h2{font-size:clamp(28px,3.8vw,42px);max-width:20em}
+h3{font-size:22px;line-height:1.2;font-weight:800}
+.band{padding:clamp(44px,6vw,84px) max(5vw,16px)}.wrap{max-width:1160px;margin:auto}
+header{padding:20px max(5vw,16px) 0}header .wrap{display:flex;justify-content:space-between;align-items:center;font-weight:800;font-size:20px}
+header a{font-size:16px;color:inherit;padding:10px 0}
+.hero{padding-top:clamp(28px,4vw,56px)}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);gap:clamp(32px,5vw,64px);align-items:center}
+.lead{font-size:clamp(18px,1.8vw,20px);margin:22px 0 28px;max-width:32em}
+.btn{display:inline-block;background:var(--pink);color:var(--deep);font-weight:800;text-decoration:none;padding:14px 24px;border-radius:10px}
+.btn:hover{filter:brightness(1.08)}a:focus-visible{outline:3px solid var(--ink);outline-offset:3px}
+.week{background:var(--card);border-radius:18px;padding:clamp(18px,2.4vw,28px)}
+.week>p{font-weight:800;font-size:19px}
+.day{display:grid;grid-template-columns:44px minmax(0,1fr);gap:10px;padding:11px 0;border-top:1px solid var(--line)}
+.day:first-child{margin-top:14px}.day b{font-size:15px;padding-top:4px}.day ul{display:flex;flex-wrap:wrap;gap:7px}
+.day li{font-size:14px;line-height:1.35;padding:5px 11px;border-radius:7px;background:var(--ink);color:var(--card);font-weight:600}
+.day .off{background:none;color:var(--mute);font-weight:400;box-shadow:inset 0 0 0 1px var(--line);text-decoration:line-through;text-decoration-color:var(--pink);text-decoration-thickness:2px}
+.day .in{background:var(--pink);color:var(--deep)}
+.week .cap{font-weight:400;font-size:14px;color:var(--mute);border-top:1px solid var(--line);padding-top:12px}
+.dark{background:var(--deep);color:var(--ice)}
+.sub{font-size:19px;margin-top:16px;max-width:38em}
+.three{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0;margin-top:36px}
+.three>div{padding:4px 28px;border-left:1px solid #dff1f73d}.three>div:first-child{padding-left:0;border:0}
+.three h3{font-size:26px}.three p{margin-top:10px}
+.close{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px;margin-top:32px}
+.close>div{border-radius:18px;padding:clamp(22px,3vw,34px);background:var(--card)}
+.close>div:not(.you){background:#0c3242}.close>div:not(.you) li{border-color:#dff1f72b}
+.close .you{background:var(--pink);color:var(--deep)}
+.close li{padding:12px 0;border-top:1px solid var(--line)}.close .you li{border-color:#06222e40}.close h3{margin-bottom:14px}
+.on{background:var(--pink);color:var(--deep);border-radius:18px;padding:clamp(24px,3.4vw,44px);margin-top:32px;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px 48px;align-items:center}
+.on h3{font-size:clamp(26px,3vw,36px);line-height:1.12}.on p{font-size:18px}
+.build{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 48px;margin-top:20px}
+.build>div{padding:22px 0;border-bottom:1px solid var(--line)}.build p{margin-top:6px}
+.get{background:var(--card)}
+.get dl{margin-top:28px}.get dl div{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.3fr);gap:8px 40px;padding:20px 0;border-top:1px solid var(--line)}
+.get dt{font-weight:800;font-size:22px;line-height:1.25}
+.proof .wrap{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px 64px;align-items:center}
+.proof a{color:inherit;font-weight:600}
+.proof .sub{margin:0}
+.end{background:var(--pink);color:var(--deep)}.end p{font-size:19px;margin:16px 0 26px;max-width:36em}
+.end .btn{background:var(--deep);color:#fff;overflow-wrap:anywhere}
+@media(max-width:860px){.hero .wrap,.proof .wrap{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:680px){.on,.build,.three,.close,.get dl div{grid-template-columns:minmax(0,1fr)}.three>div,.three>div:first-child{padding:20px 0;border:0;border-top:1px solid #dff1f73d}}
+</style></head><body>
+<header><div class="wrap"><span>SYOS</span><a href="#talk">Talk to us</a></div></header>
+<main>
+<section class="band hero"><div class="wrap">
+ <div>
+  <h1>Your company needs you on every front. Not in every customer call.</h1>
+  <p class="lead">Product, fundraising, sales, hiring. And somehow you still run every customer yourself. We bring the senior leadership your customer organization needs, one day a week, so it works without you in the middle.</p>
+  <a class="btn" href="#talk">Get your week back</a>
+ </div>
+ <div class="week"><p>Your week, once customers run without you</p><div id="days"></div><p class="cap">Crossed out: off your plate. Pink: the customer moment that really needs you. Example week.</p></div>
+</div></section>
+
+<section class="band dark"><div class="wrap">
+ <h2>Who leads your customers while you lead the company?</h2>
+ <p class="sub">Your customers need senior leadership now, even if it isn't a full-time role yet. We bring that leadership. Your CSM remains the expert on your product, your domain and your customers' business.</p>
+ <div class="three">
+  <div><h3>Your CSM</h3><p>The domain and business expert. Knows your product and your customers best, and owns the relationship day to day.</p></div>
+  <div><h3>Us</h3><p>Set the direction, build the process, coach your CSM, and help turn POCs into paying customers.</p></div>
+  <div><h3>You</h3><p>Run the company, with an executive partner beside you for everything customer-facing, focused on what you need most right now.</p></div>
+ </div>
+</div></section>
+
+<section class="band"><div class="wrap">
+ <h2>It starts with onboarding. Then we build what keeps it running.</h2>
+ <div class="on"><h3>Onboarding, built around your product and your customers</h3>
+  <p>The first weeks shape whether a customer stays. No two companies onboard the same way, so we don't arrive with a template. We learn what value means for your customers, and build the shortest way to get them there, whether or not you're on the call.</p>
+ </div>
+ <div class="build">
+  <div><h3>An internal feedback loop</h3><p>What customers say reaches product in a form it can act on, and customers hear back.</p></div>
+  <div><h3>Light processes that survive growth</h3><p>Simple enough to use tomorrow morning, solid enough to hold when you have many more customers.</p></div>
+  <div><h3>Teams in sync</h3><p>Sales, product, support and your CSM work from the same picture of every customer.</p></div>
+  <div><h3>Systems, only when you need them</h3><p>We start with the tools you have, and add infrastructure when the work calls for it.</p></div>
+ </div>
+</div></section>
+
+<section class="band dark"><div class="wrap">
+ <h2>You stay close to customers. Only where it counts.</h2>
+ <p class="sub">Early on, customers buy the founder too. We won't take that away. We make sure your time goes to the conversations only you can have.</p>
+ <div class="close">
+  <div class="you"><h3>You're in the room</h3><ul><li>The customers who shape your product</li><li>The executive relationship at your biggest accounts</li><li>The POC that can change your year</li></ul></div>
+  <div><h3>It's handled</h3><ul><li>Onboarding, check-ins and business reviews</li><li>Running POCs and spotting room to grow</li><li>The "quick question" that eats your evening</li></ul></div>
+ </div>
+</div></section>
+
+<section class="band get"><div class="wrap">
+ <h2>What you have that you don't have today</h2>
+ <dl>
+  <div><dt>Time for the other fronts</dt><dd>Customer work stops landing on you by default. It has an owner, and the owner has someone senior behind them.</dd></div>
+  <div><dt>POCs with a clear path to yes</dt><dd>Every POC has agreed goals, an owner and a next step, so you know where each one stands and what it takes to close it.</dd></div>
+  <div><dt>A customer story for your board</dt><dd>Retention, growth and usage, told the way investors and your next buyers need to hear it.</dd></div>
+  <div><dt>An organization that's yours</dt><dd>Everything we build, and a stronger CSM, stays with you. When it's time for a full-time Head of CS, we help you hire one into something that already works.</dd></div>
+ </dl>
+</div></section>
+
+<section class="band dark proof"><div class="wrap">
+ <h2>Decades of experience, without the full-time hire</h2>
+ <p class="sub">What is happening to you for the first time, we have already handled across many companies. You get that judgment from week one, from <a href="https://www.linkedin.com/in/yael-haloutz/">Yael Haloutz</a> and <a href="https://www.linkedin.com/in/sivanmore/">Sivan More</a>.</p>
+</div></section>
+
+<section class="band end" id="talk"><div class="wrap">
+ <h2>Which customer are you still carrying yourself?</h2>
+ <p>Start there. Tell us about them, and we'll talk through what it would take to get them off your plate and keep them happy.</p>
+ <a class="btn" href="mailto:sivanmorebiz@gmail.com">sivanmorebiz@gmail.com</a>
+</div></section>
+</main>
+<script>{
+const d=[["Mon",["Roadmap",""],["Onboarding call","off"],["Usage questions","off"]],["Tue",["Investor meeting",""],["Weekly check-ins","off"]],["Wed",["Biggest account, executive meeting","in"],["Escalation thread","off"]],["Thu",["Closing a new deal",""],["POC follow-ups","off"],["Business review deck","off"]],["Fri",["Hiring",""],["Time to think",""],["\u201cQuick question\u201d","off"]]];
+document.getElementById("days").innerHTML=d.map(([n,...t])=>`<div class="day"><b>${n}</b><ul>${t.map(([x,c])=>`<li class="${c}">${x}</li>`).join("")}</ul></div>`).join("")
+}</script>
+</body></html>
